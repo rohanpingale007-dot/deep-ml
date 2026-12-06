@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:18:46.206Z",
+  "generated_at": "2026-12-06T22:20:10.108Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -546,6 +546,19 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-06T22:18:44.644Z",
       "last_pushed_at": "2026-12-06T22:18:44.644Z"
+    },
+    "problem:1101": {
+      "kind": "problem",
+      "id": "1101",
+      "title": "SELECT all rows",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1101",
+      "path": "problems/1101-select-all-rows",
+      "first_solved_at": "2026-12-06T22:20:08.958Z",
+      "last_pushed_at": "2026-12-06T22:20:08.958Z",
+      "language": "sql",
+      "lines": 3
     }
   }
 }
